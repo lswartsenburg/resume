@@ -5,7 +5,7 @@
   </header>
   <section id="languages">
     {{#each resume.languages}}
-    <div class="display">
+    <div class="item">
       {{#if language}}
       <h3 class="language">
         {{language}}
@@ -13,7 +13,7 @@
       {{/if}}
       <div class="item">
         {{#if fluency}}
-        <div class="level fluency {{toLowerCase fluency}}">
+        <div class="level fluency {{spaceToDash fluency}}">
           {{#if fluencyDisplay}}
           <em>{{fluencyDisplay}}</em>
           {{else}}

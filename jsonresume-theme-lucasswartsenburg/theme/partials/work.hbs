@@ -1,22 +1,13 @@
 {{#if resume.work.length}}
 <section class="section">
 	<header>
-		<h2 class='section-title'>Work Experience <span class="item-count">({{resume.work.length}})</span></h2>
+		<h2 class='section-title'>Work Experience</h2>
 	</header>
 
 	<section id="work">
 		{{#each resume.work}}
 		<section class="work-item">
 			{{#if company}}
-
-				{{#hasSummaryOrHighlights summary highlights}}
-					{{#if @first}}
-						<input id="work-item-{{@index}}" type="checkbox" class="toggle-item" checked="checked" />
-					{{else}}
-						<input id="work-item-{{@index}}" type="checkbox" class="toggle-item" />
-					{{/if}}
-					<label for="work-item-{{@index}}"></label>
-				{{/hasSummaryOrHighlights}}
 
 			<header class="clear">
 				{{#if position}}
@@ -60,7 +51,7 @@
 				{{/each}}
 			</ul>
 			{{/if}}
-			<div class="item" id="work-item">
+			<div class="item work-details">
 				{{#if summary}}
 				<div class="summary">{{paragraphSplit summary}}</div>
 				{{/if}}

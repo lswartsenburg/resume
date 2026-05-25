@@ -1,20 +1,22 @@
 ---
 basics:
   name: Lucas Swartsenburg
-  label: Software Engineer / Product Manager / Entrepreneur
+  label: Staff Software Engineer · Applied AI
   picture: ''
   email: lucasswartsenburg@gmail.com
-  phone: "(415) 996-9796"
+  phone: "(510) 203-5268"
   website: http://lucasswartsenburg.com
   summary: >
-    Experienced coding language agnostic Software professional with a wide variety in previous roles as a Software Engineer, Solution Architect,
-    and Technical Product Manager. Excels at data projects and products that deliver value to customers. Loves the confluence of code, product, and people.
+    Staff software engineer at Meta building applied AI for content integrity at scale: semantic scoring,
+    supervised fine-tuning, and human-in-the-loop systems that cut review cost and improve enforcement.
+    Player-coach who designs production ML, sets technical direction, and grows teams through hiring and mentorship.
+    Co-founded dimmo.ai as CTO while at Meta. Background in product and platform work helps land models in real workflows.
   location:
-    address: 1520 Bedford Ave Apt. 4a
-    postalCode: NY 11216
-    city: Brooklyn
+    address: 1631 courtland rd
+    postalCode: VA 22306
+    city: Alexandria
     countryCode: US
-    region: New York
+    region: Virginia
   profiles:
   - network: Twitter
     username: lswartsenburg
@@ -28,18 +30,33 @@ basics:
   - network: linkedin
     username: lucasswartsenburg
     url: https://www.linkedin.com/in/lucasswartsenburg/
-  # - network: dev
-  #   username: lswartsenburg
-  #   url: https://dev.to/lswartsenburg
 work:
 - company: Meta
-  position: Software Engineer
+  position: Staff Software Engineer
   website: https://www.meta.com/
   startDate: '2021-09-01'
   highlights:
-  - Build release infrastructure, reducing release stabilization from 5 to 2 weeks
-  - Internally recruited a 9-person team
-  - Mentored 7 young engineers
+  - Built and deployed a semantic scoring model to automate triage of benign user-reported content, saving ~$15M annually in human review costs
+  - Integrated model predictions into reviewer workflows, increasing recall (true positives) by 5–10% across content policies
+  - Led Central Integrity team that improved enforcement accuracy on the most serious violating content across Meta platforms by 10% in 2025
+  - Led team producing high-quality labels for all Meta content policies and built augmentations that helped human reviewers prevent mistakes
+  - Produced hundreds of thousands of 90%-accurate labels for supervised fine-tuning models poised to automate 20,000 human reviewers and reduce annual cost by ~$2B
+  - Reduced Gemini inference cost from ~$40M to ~$1.5M annually by smoothing spiky QPS through scheduling and batching
+  - Internally recruited a 9-person team and mentored 7 engineers while delivering release and integrity systems
+  - Led Meta Wearables releases and built release infrastructure that reduced stabilization from 5 to 2 weeks
+  location:
+    city: New York
+    countryCode: US
+- company: dimmo.ai
+  position: Co-founder / CTO
+  website: https://dimmo.ai
+  startDate: '2024-02-01'
+  endDate: '2025-06-01'
+  highlights:
+  - Built the product prototype as technical co-founder and CTO
+  - Drove launch traction with 50k visitors on launch day and 1,089 companies onboarded
+  - Raised ~$1M in venture funding
+  - Hired and led 3 remote engineers
   location:
     city: New York
     countryCode: US
@@ -49,9 +66,9 @@ work:
   startDate: '2020-12-01'
   endDate: '2021-09-01'
   highlights:
-  - Build engineering team from the ground up, hiring 2 engineers on the team
-  - Current Architect of the RapidAPI Testing product
-  - Guiding the product team in finding the right product strategy
+  - Built engineering team from the ground up, hiring 2 engineers
+  - Architected the RapidAPI Testing product
+  - Guided the product team in finding the right product strategy
   location:
     city: San Francisco
     countryCode: US
@@ -61,23 +78,20 @@ work:
   startDate: '2020-01-01'
   endDate: '2020-12-01'
   highlights:
-  - Wrote integration framework supporting 30+ integrations written in Python
-  - Wrote 12 integrations pulling data from obscure embedded databases, a telnet server, and using web scrapers
-  - Deployed a 1000+ node Kubernetes cluster on AWS
-  - Build local caching solution, reducing the load on the backend with ~95%
-  - Hired 4 Software Engineers, 2 Support Engineers, and the VP of engineering
+  - Wrote integration framework supporting 30+ integrations in Python
+  - Deployed a 1000+ node Kubernetes cluster on AWS; built caching that reduced backend load ~95%
+  - Hired 4 software engineers, 2 support engineers, and the VP of Engineering
   location:
     city: San Francisco
     countryCode: US
-- company: Itso / Software engineer / Product Manager
+- company: Itso
   position: Co-founder
   website: https://www.itso.io/
   startDate: '2019-05-01'
   endDate: '2020-01-01'
   highlights:
-  - Organized over 100 product interviews to find and validate interesting problems
-  - Developed "Meetics" from idea, to research and data analysis, to launch
-  - Interviewed with Y-Combinator
+  - Organized 100+ product interviews to validate problems; launched Meetics from research through launch
+  - Interviewed with Y Combinator
   location:
     city: Austin
     countryCode: US
@@ -87,12 +101,10 @@ work:
   startDate: '2015-02-01'
   endDate: '2019-05-01'
   highlights:
-  - Worked with key stakeholders to launch a new way of pricing and packing, resulting in a 92% new ARR increase in the first quarter
-  - Re-launched the Optimizely developer website. The website is the highest-rated resource available to Optimizely customers
-  - Launched the public REST API, adopted by 62% of paying customers, and a JS API, adopted by 86% of paying customers
-  - Implemented product tracking which is used to track all product OKRs
-  - Launched GDPR SAR automation, reducing the load on our support team with 2 FTEs
-  - Grew our technology partnerships from 12 to 73 within a year
+  - Launched new pricing and packaging with stakeholders, driving 92% new ARR growth in the first quarter
+  - Launched public REST API (62% of paying customers) and JS API (86% of paying customers)
+  - Launched GDPR SAR automation, saving 2 FTEs of support load
+  - Grew technology partnerships from 12 to 73 within a year
   location:
     city: San Francisco
     countryCode: US
@@ -102,11 +114,9 @@ work:
   startDate: '2013-03-01'
   endDate: '2015-02-01'
   highlights:
-  - Helped grow the EMEA headquarters from 3 to 70 employees
-  - Build relationships with 60 customers and developed them from presales to growth opportunity
-  - Created integrations with digital products which drove the creation of a “technology partner team”
-  - Trained new employees
-  - Started the development of the Optimizely certification
+  - Helped grow EMEA headquarters from 3 to 70 employees
+  - Built relationships with 60 customers from presales through growth
+  - Created integrations that drove formation of a dedicated technology partner team
   location:
     city: Amsterdam
     countryCode: NL
@@ -116,17 +126,16 @@ work:
   startDate: '2012-02-01'
   endDate: '2013-03-01'
   highlights:
-  - Developed an Android app and Python backend to access all surveillance video streams in hospitals
+  - Developed Android app and Python backend for hospital surveillance video access
   location:
     city: Zoetermeer
     countryCode: NL
 - company: Black Stork
-  position: Co-founder / Software engineer
+  position: Co-founder / Software Engineer
   startDate: '2012-02-01'
   endDate: '2013-03-01'
   highlights:
-  - Secured funding to develop an iOS and Android app to run Dutch auctions
-  - Developed and launched a Python backend, Android app, and iOS app
+  - Secured funding and shipped Python backend with iOS and Android apps for Dutch auctions
   location:
     city: Amsterdam
     countryCode: NL
@@ -139,30 +148,35 @@ work:
   location:
     city: Amsterdam
     countryCode: NL
-volunteer:
-- organization: Kauffman Foundation
-  position: Startupweekend mentor
-  website: https://www.kauffman.org/
-  startDate: '2013-07-01'
-  endDate: '2013-07-03'
-- organization: Jeugdschaatsen Zaanstreek
-  position: Ices Skating teacher and web developer
-  website: https://jeugdschaatsenzaanstreek.nl/
-  startDate: '2009-06-01'
-  endDate: '2011-12-01'
 education:
-- institution: The University of Amsterdam
+- institution: University of California, Berkeley
+  area: Cybersecurity
+  studyType: Master
+  startDate: '2023-08-01'
+  endDate: '2026-12-01'
+  summary: Remote program; expected graduation December 2026
+  location:
+    city: Berkeley
+    countryCode: US
+- institution: University of Amsterdam
   area: Computer Science
   studyType: Bachelor
   startDate: '2009-06-01'
   endDate: '2012-06-01'
-  summary: |
-    "The bachelor’s programme in Computer Science teaches students to develop and improve computer systems. In view of growing automation, it is not surprising that this new science should be on the rise. This means there is quite a demand for well-trained computer scientists.
-    The programme covers computer programming, steering systems and networks, data bases and translator construction as well as artificial intelligence and multimedia. A solid theoretical foundation is provided in such fields as logic, reasoning and computability. ", UvA website
   location:
     city: Amsterdam
     countryCode: NL
 skills:
+- name: Applied AI
+  level: Expert
+  keywords:
+  - Semantic similarity / embedding models
+  - Human-in-the-loop ML & reviewer tooling
+  - Labeling pipelines & quality evaluation
+  - Supervised fine-tuning (SFT) at scale
+  - Inference optimization & cost efficiency
+  - Trust & safety / content moderation
+  - Experimentation (recall, precision, calibration)
 - name: Software Engineering
   level: Master
   keywords:
@@ -183,25 +197,20 @@ skills:
   - Stakeholder management
   - Product Launch
 - name: Leadership
-  level: intermediate
+  level: Expert
   keywords:
-  - Onboarding
-  - Hiring
+  - Technical direction
+  - Mentorship & onboarding
+  - Hiring & bar-raising
+  - Cross-functional leadership
   - Strategy
+  - Roadmap delivery
 languages:
 - language: English
   fluency: Excellent
 - language: Dutch
   fluency: Native speaker
-- language: French
-  fluency: Beginner
-- language: German
-  fluency: Beginner
 references:
 - name: Holger Tamm
   reference: |
-    I have come to appreciate Lucas as motor for change who challenges the status-quo. As a product manager and engineer, he is continuously striving to improve customer and in-house experiences by designing and building solutions. He does this through close collaboration with all relevant stakeholders (internal and external) as well by collecting data insights. Lucas is able to
-
-    His product management skills paired with deep engineering expertise enables Lucas to guide teams and implement complex solutions. Lucas is a hardworking, passionate and caring team player, who is able to bring out the best in his team. I have seen him excel by forging strong relationships and joint visions.
-
-    I would hire Lucas any time, if I would have an opening.
+    Lucas combines deep engineering expertise with product management skills to guide teams and implement complex solutions. A hardworking, passionate team player who brings out the best in others—I would hire him any time.

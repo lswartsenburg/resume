@@ -415,6 +415,36 @@ section .location {
   padding-bottom: 0.5em;
 }
 
+#education .education-item {
+  padding: 0.25em 0 0.35em;
+}
+
+#education .education-item:last-child {
+  padding-bottom: 0;
+}
+
+#education .education-school {
+  font-size: 1.2rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+#education .education-degree {
+  color: #202931;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+#education .education-summary {
+  color: #606d76;
+  line-height: 1.35;
+  margin-top: 0.35em;
+}
+
+#education .education-summary p {
+  margin: 0;
+}
+
 .fa.social {
   font-size: 1.1em;
 }
@@ -516,7 +546,8 @@ section .location {
 }
 
 #skills .item .keywords {
-  width: 15em;
+  width: auto;
+  margin-bottom: 0;
 }
 
 /* Skill chart */
@@ -562,8 +593,10 @@ section .location {
   width: 7.5em;
 }
 
+.level.expert .bar::after,
 .level.master .bar::after,
-.level.native.speaker .bar::after,  .level.excellent .bar::after {
+.level.native-speaker .bar::after,
+.level.excellent .bar::after {
   background: #59c596;
   width: 10em;
 }
@@ -571,6 +604,10 @@ section .location {
 #references .item {
   padding-left: 0.5em;
   border-left: 5px solid #ff6d1f;
+}
+
+#references .reference-title {
+  color: #606d76;
 }
 
 .section > section > section {
@@ -632,6 +669,16 @@ section .location {
     float: left;
     width: 70%;
     word-break: normal;
+  }
+  #skills {
+    column-gap: 1.5em;
+  }
+  #skills .item {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    padding: 0 0 0.5em 0;
   }
   .section header .date {
     padding: 0.2em;
@@ -750,6 +797,7 @@ section .location {
 #languages .item {
   width: 190px;
 }
+
   </style>
   
   </head>
@@ -885,10 +933,8 @@ section .location {
     				<a target="_blank" href="https://dimmo.ai">https://dimmo.ai</a>
     			</span>  			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Built the product prototype as technical co-founder and CTO</p></li>
     					<li><p>Drove launch traction with 50k visitors on launch day and 1,089 companies onboarded</p></li>
-    					<li><p>Raised ~$1M in venture funding</p></li>
-    					<li><p>Hired and led 3 remote engineers</p></li>
+    					<li><p>Raised ~$1M in venture funding; hired and led 3 remote engineers</p></li>
     				</ul>
     			</div>
     		</section>
@@ -912,9 +958,7 @@ section .location {
     				<a target="_blank" href="https://www.rapidapi.com/">https://www.rapidapi.com/</a>
     			</span>  			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Built engineering team from the ground up, hiring 2 engineers</p></li>
-    					<li><p>Architected the RapidAPI Testing product</p></li>
-    					<li><p>Guided the product team in finding the right product strategy</p></li>
+    					<li><p>Architected RapidAPI Testing; built the engineering team from the ground up, hiring 2 engineers</p></li>
     				</ul>
     			</div>
     		</section>
@@ -938,9 +982,8 @@ section .location {
     				<a target="_blank" href="https://www.nexhealth.com/">https://www.nexhealth.com/</a>
     			</span>  			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Wrote integration framework supporting 30+ integrations in Python</p></li>
+    					<li><p>Started the Python integration framework supporting 30+ healthcare data integrations, sold to customers as NexHealth Synchronizer</p></li>
     					<li><p>Deployed a 1000+ node Kubernetes cluster on AWS; built caching that reduced backend load ~95%</p></li>
-    					<li><p>Hired 4 software engineers, 2 support engineers, and the VP of Engineering</p></li>
     				</ul>
     			</div>
     		</section>
@@ -964,18 +1007,17 @@ section .location {
     				<a target="_blank" href="https://www.itso.io/">https://www.itso.io/</a>
     			</span>  			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Organized 100+ product interviews to validate problems; launched Meetics from research through launch</p></li>
-    					<li><p>Interviewed with Y Combinator</p></li>
+    					<li><p>Validated startup ideas through 100+ customer interviews; built and launched Meetics from research to product</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
     			<header class="clear">
-    					<div class="position">Product Manager</div>
+    					<div class="position">Product Manager / Solution Architect</div>
     				<div class="company">Optimizely</div>
     				<div class="date">
-    						<span class="startDate">Feb 2015</span>
+    						<span class="startDate">Mar 2013</span>
     						<span class="endDate">- May 2019</span>
     				</div>
     			</header>
@@ -989,93 +1031,18 @@ section .location {
     				<a target="_blank" href="https://www.optimizely.com/">https://www.optimizely.com/</a>
     			</span>  			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Launched new pricing and packaging with stakeholders, driving 92% new ARR growth in the first quarter</p></li>
-    					<li><p>Launched public REST API (62% of paying customers) and JS API (86% of paying customers)</p></li>
-    					<li><p>Launched GDPR SAR automation, saving 2 FTEs of support load</p></li>
-    					<li><p>Grew technology partnerships from 12 to 73 within a year</p></li>
+    					<li><p>Launched developer platform, APIs, GDPR automation, product analytics, pricing changes, and technology partnerships across product and pre-sales roles</p></li>
     				</ul>
     			</div>
     		</section>
     		<section class="work-item">
     
     			<header class="clear">
-    					<div class="position">Solution Architect</div>
-    				<div class="company">Optimizely</div>
-    				<div class="date">
-    						<span class="startDate">Mar 2013</span>
-    						<span class="endDate">- Feb 2015</span>
-    				</div>
-    			</header>
-    
-    			<span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Amsterdam</span>
-    				<span class="countryCode">(NL)</span>
-    			</span>
-    			<span class="website">
-    				<a target="_blank" href="https://www.optimizely.com/">https://www.optimizely.com/</a>
-    			</span>  			<div class="item work-details">
-    				<ul class="highlights">
-    					<li><p>Helped grow EMEA headquarters from 3 to 70 employees</p></li>
-    					<li><p>Built relationships with 60 customers from presales through growth</p></li>
-    					<li><p>Created integrations that drove formation of a dedicated technology partner team</p></li>
-    				</ul>
-    			</div>
-    		</section>
-    		<section class="work-item">
-    
-    			<header class="clear">
-    					<div class="position">Software Engineer</div>
-    				<div class="company">Zetacom</div>
-    				<div class="date">
-    						<span class="startDate">Feb 2012</span>
-    						<span class="endDate">- Mar 2013</span>
-    				</div>
-    			</header>
-    
-    			<span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Zoetermeer</span>
-    				<span class="countryCode">(NL)</span>
-    			</span>
-    			<span class="website">
-    				<a target="_blank" href="https://www.zetacom.nl/">https://www.zetacom.nl/</a>
-    			</span>  			<div class="item work-details">
-    				<ul class="highlights">
-    					<li><p>Developed Android app and Python backend for hospital surveillance video access</p></li>
-    				</ul>
-    			</div>
-    		</section>
-    		<section class="work-item">
-    
-    			<header class="clear">
-    					<div class="position">Co-founder / Software Engineer</div>
-    				<div class="company">Black Stork</div>
-    				<div class="date">
-    						<span class="startDate">Feb 2012</span>
-    						<span class="endDate">- Mar 2013</span>
-    				</div>
-    			</header>
-    
-    			<span class="location">
-    				<span class="fas fa-map-marker-alt"></span>
-    				<span class="city">Amsterdam</span>
-    				<span class="countryCode">(NL)</span>
-    			</span>
-     			<div class="item work-details">
-    				<ul class="highlights">
-    					<li><p>Secured funding and shipped Python backend with iOS and Android apps for Dutch auctions</p></li>
-    				</ul>
-    			</div>
-    		</section>
-    		<section class="work-item">
-    
-    			<header class="clear">
-    					<div class="position">Junior Web Developer</div>
-    				<div class="company">Bloomreach</div>
+    					<div class="position">Software Engineer / Co-founder</div>
+    				<div class="company">Earlier Experience</div>
     				<div class="date">
     						<span class="startDate">Feb 2010</span>
-    						<span class="endDate">- Feb 2012</span>
+    						<span class="endDate">- Mar 2013</span>
     				</div>
     			</header>
     
@@ -1086,7 +1053,7 @@ section .location {
     			</span>
      			<div class="item work-details">
     				<ul class="highlights">
-    					<li><p>Developed and supported a Java-based CMS for enterprise customers</p></li>
+    					<li><p>Built Java, Python, Android, and iOS products across CMS, hospital surveillance, and marketplace applications</p></li>
     				</ul>
     			</div>
     		</section>
@@ -1107,13 +1074,12 @@ section .location {
     				<div class="bar"></div>
     			</div>
     			<ul class="keywords">
-    				<li>Semantic similarity / embedding models</li>
-    				<li>Human-in-the-loop ML &amp; reviewer tooling</li>
-    				<li>Labeling pipelines &amp; quality evaluation</li>
-    				<li>Supervised fine-tuning (SFT) at scale</li>
-    				<li>Inference optimization &amp; cost efficiency</li>
-    				<li>Trust &amp; safety / content moderation</li>
-    				<li>Experimentation (recall, precision, calibration)</li>
+    				<li>Embeddings</li>
+    				<li>HITL ML</li>
+    				<li>Labeling systems</li>
+    				<li>SFT pipelines</li>
+    				<li>Inference optimization</li>
+    				<li>Model evaluation</li>
     			</ul>
     		</div>
     		<div class="item">
@@ -1129,11 +1095,11 @@ section .location {
     				<li>Python</li>
     				<li>Java</li>
     				<li>Node</li>
-    				<li>Vue / React / JS</li>
-    				<li>SQL &amp; NoSQL databases</li>
-    				<li>Devops / Infra</li>
-    				<li>Docker / Kubernetes</li>
-    				<li>CI / CD</li>
+    				<li>React / Vue</li>
+    				<li>SQL / NoSQL</li>
+    				<li>DevOps / Infra</li>
+    				<li>Kubernetes</li>
+    				<li>CI/CD</li>
     			</ul>
     		</div>
     		<div class="item">
@@ -1150,46 +1116,24 @@ section .location {
     				<li>Data Analysis</li>
     				<li>Customer Interviews</li>
     				<li>Stakeholder management</li>
+    				<li>Technical leadership</li>
     				<li>Product Launch</li>
-    			</ul>
-    		</div>
-    		<div class="item">
-    			<h3 class="name">
-    				Leadership
-    			</h3>
-    			 
-    			<div class="level expert">
-    				<em>Expert</em>
-    				<div class="bar"></div>
-    			</div>
-    			<ul class="keywords">
-    				<li>Technical direction</li>
-    				<li>Mentorship &amp; onboarding</li>
-    				<li>Hiring &amp; bar-raising</li>
-    				<li>Cross-functional leadership</li>
-    				<li>Strategy</li>
-    				<li>Roadmap delivery</li>
     			</ul>
     		</div>
     	</section>
     </section>
     <section class="section">
       <header>
-        <h2 class='section-title'>Education <span class="item-count">(2)</span></h2>
+        <h2 class='section-title'>Education</h2>
       </header>
     
       <section id="education">
         <section class="education-item">
           <header class="clear">
             <div class="header-left">
-              <div class="studyType">
-                Master
-              </div>
-              <div class="area">
-                Cybersecurity
-              </div>
-              <div class="institution">
-                University of California, Berkeley
+              <h3 class="education-school">University of California, Berkeley</h3>
+              <div class="education-degree">
+                Master&#x27;s degree, Cybersecurity
               </div>
             </div>
             <div class="date">
@@ -1202,28 +1146,14 @@ section .location {
             </div>
           </header>
     
-          <span class="location">
-            <span class="fas fa-map-marker-alt"></span>
-            <span class="city">Berkeley, </span>
-            <span class="countryCode">(US)</span>
-          </span>
     
-    
-          <div class="item">
-            <div class="summary"><p>Remote program; expected graduation December 2026</p></div>
-          </div>
         </section>
         <section class="education-item">
           <header class="clear">
             <div class="header-left">
-              <div class="studyType">
-                Bachelor
-              </div>
-              <div class="area">
-                Computer Science
-              </div>
-              <div class="institution">
-                University of Amsterdam
+              <h3 class="education-school">University of Amsterdam</h3>
+              <div class="education-degree">
+                Bachelor&#x27;s degree, Computer Science
               </div>
             </div>
             <div class="date">
@@ -1235,12 +1165,6 @@ section .location {
               </span>
             </div>
           </header>
-    
-          <span class="location">
-            <span class="fas fa-map-marker-alt"></span>
-            <span class="city">Amsterdam, </span>
-            <span class="countryCode">(NL)</span>
-          </span>
     
     
         </section>
@@ -1255,22 +1179,18 @@ section .location {
           <h3 class="language">
             English
           </h3>
-          <div class="item">
-            <div class="level fluency excellent">
-              <em>Excellent</em>
-              <div class="bar"></div>
-            </div>
+          <div class="level fluency excellent">
+            <em>Excellent</em>
+            <div class="bar"></div>
           </div>
         </div>
         <div class="item">
           <h3 class="language">
             Dutch
           </h3>
-          <div class="item">
-            <div class="level fluency native-speaker">
-              <em>Native speaker</em>
-              <div class="bar"></div>
-            </div>
+          <div class="level fluency native-speaker">
+            <em>Native speaker</em>
+            <div class="bar"></div>
           </div>
         </div>
       </section>
@@ -1286,6 +1206,9 @@ section .location {
           </blockquote>
           <div class="name">
             Holger Tamm
+          </div>
+          <div class="reference-title">
+            Director for Governance, Risk, and Compliance Tooling at Meta
           </div>
         </div>
       </section>

@@ -53,10 +53,8 @@ work:
   startDate: '2024-02-01'
   endDate: '2025-06-01'
   highlights:
-  - Built the product prototype as technical co-founder and CTO
   - Drove launch traction with 50k visitors on launch day and 1,089 companies onboarded
-  - Raised ~$1M in venture funding
-  - Hired and led 3 remote engineers
+  - Raised ~$1M in venture funding; hired and led 3 remote engineers
   location:
     city: New York
     countryCode: US
@@ -66,9 +64,7 @@ work:
   startDate: '2020-12-01'
   endDate: '2021-09-01'
   highlights:
-  - Built engineering team from the ground up, hiring 2 engineers
-  - Architected the RapidAPI Testing product
-  - Guided the product team in finding the right product strategy
+  - Architected RapidAPI Testing; built the engineering team from the ground up, hiring 2 engineers
   location:
     city: San Francisco
     countryCode: US
@@ -78,9 +74,8 @@ work:
   startDate: '2020-01-01'
   endDate: '2020-12-01'
   highlights:
-  - Wrote integration framework supporting 30+ integrations in Python
+  - Started the Python integration framework supporting 30+ healthcare data integrations, sold to customers as NexHealth Synchronizer
   - Deployed a 1000+ node Kubernetes cluster on AWS; built caching that reduced backend load ~95%
-  - Hired 4 software engineers, 2 support engineers, and the VP of Engineering
   location:
     city: San Francisco
     countryCode: US
@@ -90,77 +85,41 @@ work:
   startDate: '2019-05-01'
   endDate: '2020-01-01'
   highlights:
-  - Organized 100+ product interviews to validate problems; launched Meetics from research through launch
-  - Interviewed with Y Combinator
+  - Validated startup ideas through 100+ customer interviews; built and launched Meetics from research to product
   location:
     city: Austin
     countryCode: US
 - company: Optimizely
-  position: Product Manager
+  position: Product Manager / Solution Architect
   website: https://www.optimizely.com/
-  startDate: '2015-02-01'
+  startDate: '2013-03-01'
   endDate: '2019-05-01'
   highlights:
-  - Launched new pricing and packaging with stakeholders, driving 92% new ARR growth in the first quarter
-  - Launched public REST API (62% of paying customers) and JS API (86% of paying customers)
-  - Launched GDPR SAR automation, saving 2 FTEs of support load
-  - Grew technology partnerships from 12 to 73 within a year
+  - Launched developer platform, APIs, GDPR automation, product analytics, pricing changes, and technology partnerships across product and pre-sales roles
   location:
     city: San Francisco
     countryCode: US
-- company: Optimizely
-  position: Solution Architect
-  website: https://www.optimizely.com/
-  startDate: '2013-03-01'
-  endDate: '2015-02-01'
-  highlights:
-  - Helped grow EMEA headquarters from 3 to 70 employees
-  - Built relationships with 60 customers from presales through growth
-  - Created integrations that drove formation of a dedicated technology partner team
-  location:
-    city: Amsterdam
-    countryCode: NL
-- company: Zetacom
-  position: Software Engineer
-  website: https://www.zetacom.nl/
-  startDate: '2012-02-01'
-  endDate: '2013-03-01'
-  highlights:
-  - Developed Android app and Python backend for hospital surveillance video access
-  location:
-    city: Zoetermeer
-    countryCode: NL
-- company: Black Stork
-  position: Co-founder / Software Engineer
-  startDate: '2012-02-01'
-  endDate: '2013-03-01'
-  highlights:
-  - Secured funding and shipped Python backend with iOS and Android apps for Dutch auctions
-  location:
-    city: Amsterdam
-    countryCode: NL
-- company: Bloomreach
-  position: Junior Web Developer
+- company: Earlier Experience
+  position: Software Engineer / Co-founder
   startDate: '2010-02-01'
-  endDate: '2012-02-01'
+  endDate: '2013-03-01'
   highlights:
-  - Developed and supported a Java-based CMS for enterprise customers
+  - Built Java, Python, Android, and iOS products across CMS, hospital surveillance, and marketplace applications
   location:
     city: Amsterdam
     countryCode: NL
 education:
 - institution: University of California, Berkeley
   area: Cybersecurity
-  studyType: Master
+  studyType: Master's degree
   startDate: '2023-08-01'
   endDate: '2026-12-01'
-  summary: Remote program; expected graduation December 2026
   location:
     city: Berkeley
     countryCode: US
 - institution: University of Amsterdam
   area: Computer Science
-  studyType: Bachelor
+  studyType: Bachelor's degree
   startDate: '2009-06-01'
   endDate: '2012-06-01'
   location:
@@ -170,24 +129,23 @@ skills:
 - name: Applied AI
   level: Expert
   keywords:
-  - Semantic similarity / embedding models
-  - Human-in-the-loop ML & reviewer tooling
-  - Labeling pipelines & quality evaluation
-  - Supervised fine-tuning (SFT) at scale
-  - Inference optimization & cost efficiency
-  - Trust & safety / content moderation
-  - Experimentation (recall, precision, calibration)
+  - Embeddings
+  - HITL ML
+  - Labeling systems
+  - SFT pipelines
+  - Inference optimization
+  - Model evaluation
 - name: Software Engineering
   level: Master
   keywords:
   - Python
   - Java
   - Node
-  - Vue / React / JS
-  - SQL & NoSQL databases
-  - Devops / Infra
-  - Docker / Kubernetes
-  - CI / CD
+  - React / Vue
+  - SQL / NoSQL
+  - DevOps / Infra
+  - Kubernetes
+  - CI/CD
 - name: Product Management
   level: Master
   keywords:
@@ -195,16 +153,8 @@ skills:
   - Data Analysis
   - Customer Interviews
   - Stakeholder management
+  - Technical leadership
   - Product Launch
-- name: Leadership
-  level: Expert
-  keywords:
-  - Technical direction
-  - Mentorship & onboarding
-  - Hiring & bar-raising
-  - Cross-functional leadership
-  - Strategy
-  - Roadmap delivery
 languages:
 - language: English
   fluency: Excellent
@@ -212,5 +162,6 @@ languages:
   fluency: Native speaker
 references:
 - name: Holger Tamm
+  title: Director for Governance, Risk, and Compliance Tooling at Meta
   reference: |
     Lucas combines deep engineering expertise with product management skills to guide teams and implement complex solutions. A hardworking, passionate team player who brings out the best in others—I would hire him any time.

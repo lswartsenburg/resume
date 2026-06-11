@@ -407,6 +407,36 @@ section .location {
   padding-bottom: 0.5em;
 }
 
+#education .education-item {
+  padding: 0.25em 0 0.35em;
+}
+
+#education .education-item:last-child {
+  padding-bottom: 0;
+}
+
+#education .education-school {
+  font-size: 1.2rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+#education .education-degree {
+  color: #202931;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+#education .education-summary {
+  color: #606d76;
+  line-height: 1.35;
+  margin-top: 0.35em;
+}
+
+#education .education-summary p {
+  margin: 0;
+}
+
 .fa.social {
   font-size: 1.1em;
 }
@@ -508,7 +538,8 @@ section .location {
 }
 
 #skills .item .keywords {
-  width: 15em;
+  width: auto;
+  margin-bottom: 0;
 }
 
 /* Skill chart */
@@ -554,8 +585,10 @@ section .location {
   width: 7.5em;
 }
 
+.level.expert .bar::after,
 .level.master .bar::after,
-.level.native.speaker .bar::after,  .level.excellent .bar::after {
+.level.native-speaker .bar::after,
+.level.excellent .bar::after {
   background: #59c596;
   width: 10em;
 }
@@ -563,6 +596,10 @@ section .location {
 #references .item {
   padding-left: 0.5em;
   border-left: 5px solid #ff6d1f;
+}
+
+#references .reference-title {
+  color: #606d76;
 }
 
 .section > section > section {
@@ -624,6 +661,16 @@ section .location {
     float: left;
     width: 70%;
     word-break: normal;
+  }
+  #skills {
+    column-gap: 1.5em;
+  }
+  #skills .item {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    padding: 0 0 0.5em 0;
   }
   .section header .date {
     padding: 0.2em;
